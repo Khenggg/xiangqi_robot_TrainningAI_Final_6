@@ -69,7 +69,7 @@ DIFFICULTY_OPTIONS = (
 DIFFICULTY_PRESENTATION = {
     "easy": ("兵", "PAWN", "Calm practice"),
     "medium": ("馬", "HORSE", "Balanced strategy"),
-    "hard": ("車", "XE", "Tactical pressure"),
+    "hard": ("車", "ROOK", "Tactical pressure"),
     "impossible": ("將", "GENERAL", "Master level"),
 }
 

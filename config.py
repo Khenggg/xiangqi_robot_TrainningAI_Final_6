@@ -70,7 +70,7 @@ GRIPPER_RELEASE_PULSE_SEC = 0.05
 
 # GRIP: after descending to PICK_Z, close from the pre-pick gap onto the piece
 # before lifting it.
-GRIPPER_CLOSE_PULSE_SEC = 0.09
+GRIPPER_CLOSE_PULSE_SEC = 0.5
 
 # PREPOSITION / SETTLE: close partway from fully open. This sets the gap before
 # the pick approach and restores it after lifting clear of a board release or
